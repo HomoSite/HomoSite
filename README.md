@@ -20,7 +20,7 @@ HomoSite is a user-friendly interactive web map of **1,746 hominin fossil and li
 
 Several preliminary analyses utilizing its data confirm the **taphonomic bias** in human evolution, and a **population transition in the Levant** can also be observed.
 
-## 📊 Key figures
+## Key figures
 
 | Metric | Value |
 |---|---|
@@ -31,7 +31,7 @@ Several preliminary analyses utilizing its data confirm the **taphonomic bias** 
 | *Homo* localities | 448 |
 | Molecular evidence | 77 (59 aDNA · 15 proteome · 3 both) |
 
-## 🗂️ Data & methods
+## Data & methods
 
 ### Data collection
 
@@ -49,7 +49,7 @@ The interactive map was generated with [Folium](https://python-visualization.git
 
 Analyses were restricted to the genus *Homo* (*n* = 448). Taxa were grouped into eight categories plus an "indeterminate" category. Temporal ranges of lithic industries were summarized by their 5%–95% quantiles, and the taphonomic power-law exponent β was estimated by ordinary least-squares regression on logarithmically binned site densities.
 
-## 📈 Results
+## Results
 
 ### Taxonomic composition of Homo
 
@@ -110,16 +110,19 @@ Among the 448 *Homo* localities, 140 are cave sites, 40 are rock shelters, and 3
 <p align="center"><img src="images/fig7-context-young.png" width="720"/></p>
 </details>
 
-## 💬 Discussion
+## Discussion
 
 The *Homo* record assembled here is profoundly incomplete and biased by taphonomic loss, preservation, and research history. Key cautions and insights:
 
-- **Temporal skew** — raw site-frequency curves cannot be read directly as demographic signals; correcting for time-dependent taphonomic bias is essential.
-- **Modern-human bias** — *H. sapiens* and Neanderthals dominate simply because younger, better-preserved, and more intensively studied sites survive preferentially.
-- **Levantine succession** — alternating and partly overlapping occupations argue against simple linear replacement, favoring ecological niche partitioning.
-- **Data quality** — 37.1% of records (647/1,746) still lack available references, and 35 fossil-labelled localities lack fossil descriptions; further curation is ongoing.
+**Temporal skew** — raw site-frequency curves cannot be read directly as demographic signals; correcting for time-dependent taphonomic bias is essential.
 
-## 📚 Data sources & licenses
+**Modern-human bias** — *H. sapiens* and Neanderthals dominate simply because younger, better-preserved, and more intensively studied sites survive preferentially.
+
+**Levantine succession** — alternating and partly overlapping occupations argue against simple linear replacement, favoring ecological niche partitioning.
+
+**Data quality** — 37.1% of records (647/1,746) still lack available references, and 35 fossil-labelled localities lack fossil descriptions; further curation is ongoing.
+
+## Data sources & licenses
 
 | Source | Records | License |
 |---|---|---|
@@ -129,7 +132,7 @@ The *Homo* record assembled here is profoundly incomplete and biased by taphonom
 
 Please attribute the original sources when reusing this dataset.
 
-## 🔗 References
+## References
 
 1. Uhen MD, et al. Paleobiology Database User Guide Version 1.0. *PaleoBios*. 2023;40(11).
 2. Uhen MD, et al. Paleobiology Database User Guide Version 2.0. *PaleoBios*. 2026;43(1).
