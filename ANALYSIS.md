@@ -30,7 +30,7 @@ This report describes the current HomoSite tables: the locality compilation and 
 | `age_note` present | 232 |
 | Taxon field non-empty | 525 of 1,744 |
 
-Coordinates span -42.85° to 71.87° latitude and -159.78° to 159.93° longitude; 83.0% of records are in the northern hemisphere. The most represented 10° latitude band is 40–50°N (601 records), followed by 50–60°N and 30–40°N. Latitude-band counts are in `tables/site_latitude_bands.csv`.
+Coordinates span -42.85° to 71.87° latitude and -159.78° to 159.93° longitude; 83.0% of records are in the northern hemisphere. The most represented 10° latitude band is 40–50°N (601 records), followed by 50–60°N and 30–40°N.
 
 ![Site inventory](images/fig-site-inventory.png)
 
