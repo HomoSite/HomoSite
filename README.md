@@ -32,7 +32,7 @@ A current **descriptive analysis** of the site table and morphology table is in
 [`ANALYSIS.md`](ANALYSIS.md). It describes coverage, age intervals, taxonomy and species-level
 morphological variation using the data now in the repository.
 
-## 📊 Key figures
+## Key figures
 
 | Metric | Value |
 |---|---:|
@@ -48,52 +48,52 @@ morphological variation using the data now in the repository.
 | Named numeric traits parsed | **119** (1,032 trait values from 793 records) |
 | Traits with descriptive clade contrasts | **63** |
 
-## 🔎 What the current data show
+## What the current data show
 
-- **Site ages are intervals.** For the 448 *Homo*-containing records the reported bounds are
-  0.002–3.67 Ma and the **interval-midpoint median is 90.5 ka** (IQR 41.1–354.8 ka).
-  The median interval width is 25.0 ka and 60 intervals are point ages. The youngest-bound
-  median is 62.5 ka and the oldest-bound median is 109.5 ka.
-- **The compiled age distribution is described by a flexible decay.** On the 448 Homo midpoint
-  ages (0.00725–3.03 Ma), a truncated log-logistic density has the largest Akaike weight
-  (0.803); the log-normal has 0.197 and a truncated power law 0.000 (ΔAIC = 55.5, α = 1.043).
-  This is a description of the compiled age distribution, not an estimate of preservation or
-  population size.
-- **Morphology coverage is uneven.** 26 of 28 species have at least one reported record
-  (the exceptions are *Australopithecus bahrelghazali* and *A. deyiremeda*). 367 records
-  (36.4%) are explicitly species means, so record counts are not independent specimen counts.
-  The sparsest systems are flexion (1 reported record), limbs (1), foramen (5), labyrinth (6)
-  and torus (13).
-- **Morphology is analysed across all 15 feature systems, not only brain size.** 1,032 numeric
-  trait values → 119 named traits → **63 descriptive clade contrasts**. The traits span
-  craniofacial dimensions, anterior and postcanine dentition, enamel thickness, mandibular
-  robusticity, pelvic morphology, the labyrinth and the cochlea.
-- **The broadest descriptive contrasts are not confined to endocranial volume.** The largest
-  effect sizes (ε²) are bi-parietal breadth (0.70), the ASIS–AIIS pelvic angle (0.70),
-  endocranial volume (0.69), mandibular I2 labiolingual length (0.67), posterior cranial
-  length (0.61), the mental foramen height index (0.57) and the post-orbital constriction
-  index (0.56). Only endocranial volume reaches BH q < 0.05 (q = 0.013) in the 63-trait scan.
-- **Endocranial volume by clade.** Species-level median ECV is 341 cc in Early hominins (2
-  species), 420 cc in *Australopithecus* (5), 485 cc in *Paranthropus* (3) and 826 cc in
-  *Homo* (11); Kruskal–Wallis H = 14.65, permutation P = 0.0002, ε² = 0.69.
-- **Dental, mandibular and pelvic trait patterns.** Mandibular M1 mesiodistal length does not
-  separate *Homo* and *Australopithecus* in the 10 species with values (ε² = 0.05, P = 0.277).
-  Mandibular corpus thickness at M1 is largest in *Paranthropus* (median 26.0 mm), intermediate
-  in *Australopithecus* (20.0 mm) and smallest in *Homo* (16.6 mm; ε² = 0.50, P = 0.005).
-- **The Levant is a descriptive subset, not a population-replacement test.** Within
-  28–38° N and 34–42° E there are 17 Homo-containing records: 6 *H. sapiens* only,
-  3 *H. neanderthalensis* only, 2 both and 6 other/indeterminate *Homo*. The sapiens-only
-  midpoints fall on both sides of the Neanderthal-only range (3 above, 3 below; P = 1.000).
-- **Taxonomy is a compilation of mentions.** Among the 448 Homo-containing records, 403 match
-  a named-species pattern, 42 mention more than one named species and 45 are unresolved.
-  The 449 named mentions are non-exclusive: 193 *H. sapiens*, 114 *H. neanderthalensis*,
-  56 *H. erectus* s.l. and 37 *H. heidelbergensis*.
+**Site ages are intervals.** For the 448 *Homo*-containing records the reported bounds are
+0.002–3.67 Ma and the **interval-midpoint median is 90.5 ka** (IQR 41.1–354.8 ka).
+The median interval width is 25.0 ka and 60 intervals are point ages. The youngest-bound
+median is 62.5 ka and the oldest-bound median is 109.5 ka.
+**The compiled age distribution is described by a flexible decay.** On the 448 Homo midpoint
+ages (0.00725–3.03 Ma), a truncated log-logistic density has the largest Akaike weight
+(0.803); the log-normal has 0.197 and a truncated power law 0.000 (ΔAIC = 55.5, α = 1.043).
+This is a description of the compiled age distribution, not an estimate of preservation or
+population size.
+**Morphology coverage is uneven.** 26 of 28 species have at least one reported record
+(the exceptions are *Australopithecus bahrelghazali* and *A. deyiremeda*). 367 records
+(36.4%) are explicitly species means, so record counts are not independent specimen counts.
+The sparsest systems are flexion (1 reported record), limbs (1), foramen (5), labyrinth (6)
+and torus (13).
+**Morphology is analysed across all 15 feature systems, not only brain size.** 1,032 numeric
+trait values → 119 named traits → **63 descriptive clade contrasts**. The traits span
+craniofacial dimensions, anterior and postcanine dentition, enamel thickness, mandibular
+robusticity, pelvic morphology, the labyrinth and the cochlea.
+**The broadest descriptive contrasts are not confined to endocranial volume.** The largest
+effect sizes (ε²) are bi-parietal breadth (0.70), the ASIS–AIIS pelvic angle (0.70),
+endocranial volume (0.69), mandibular I2 labiolingual length (0.67), posterior cranial
+length (0.61), the mental foramen height index (0.57) and the post-orbital constriction
+index (0.56). Only endocranial volume reaches BH q < 0.05 (q = 0.013) in the 63-trait scan.
+**Endocranial volume by clade.** Species-level median ECV is 341 cc in Early hominins (2
+species), 420 cc in *Australopithecus* (5), 485 cc in *Paranthropus* (3) and 826 cc in
+*Homo* (11); Kruskal–Wallis H = 14.65, permutation P = 0.0002, ε² = 0.69.
+**Dental, mandibular and pelvic trait patterns.** Mandibular M1 mesiodistal length does not
+separate *Homo* and *Australopithecus* in the 10 species with values (ε² = 0.05, P = 0.277).
+Mandibular corpus thickness at M1 is largest in *Paranthropus* (median 26.0 mm), intermediate
+in *Australopithecus* (20.0 mm) and smallest in *Homo* (16.6 mm; ε² = 0.50, P = 0.005).
+**The Levant is a descriptive subset, not a population-replacement test.** Within
+28–38° N and 34–42° E there are 17 Homo-containing records: 6 *H. sapiens* only,
+3 *H. neanderthalensis* only, 2 both and 6 other/indeterminate *Homo*. The sapiens-only
+midpoints fall on both sides of the Neanderthal-only range (3 above, 3 below; P = 1.000).
+**Taxonomy is a compilation of mentions.** Among the 448 Homo-containing records, 403 match
+a named-species pattern, 42 mention more than one named species and 45 are unresolved.
+The 449 named mentions are non-exclusive: 193 *H. sapiens*, 114 *H. neanderthalensis*,
+56 *H. erectus* s.l. and 37 *H. heidelbergensis*.
 
 The [full report](ANALYSIS.md) gives the methods, coverage tables, all trait
 contrasts, limitations and file links. Machine-readable results are in
 [`reproduction_package/results/descriptive_results.json`](reproduction_package/results/descriptive_results.json).
 
-## 🗂️ Data & methods
+## Data & methods
 
 ### Data collection
 
@@ -154,21 +154,7 @@ current site table and morphology table. Code is in
    random samples; there is no tree or body-mass control. BH q values describe multiple
    trait comparisons and do not make the species independent.
 
-### Software and reproducibility
-
-Python 3.10+, NumPy, pandas, SciPy, Matplotlib and Folium. From `reproduction_package/`:
-
-```bash
-python -m pip install -r requirements.txt
-python code/analyze.py          # regenerate results, figures and reports
-python code/test_analysis.py    # parser, coverage, hashes, output consistency
-python code/analyze.py --sync-github
-```
-
-The default run is deterministic (seed 20261222; 20,000 permutations; 5,000 bootstrap
-resamples). Input SHA-256 hashes and tested library versions are stored in the JSON.
-
-## 📈 Results
+## Results
 
 ### Site inventory and taxonomy
 
@@ -235,23 +221,23 @@ restricted to clades with at least two species for that trait; P values are labe
 permutations and q values are Benjamini–Hochberg adjusted across the 63 traits. 13 traits
 have ε² ≥ 0.50; only endocranial volume reaches BH q < 0.05 (q = 0.013).
 
-- **Cranial capacity:** median species ECV 341 cc (Early hominins), 420 cc (*Australopithecus*),
-  485 cc (*Paranthropus*), 826 cc (*Homo*); ε² = 0.69, P = 0.0002.
-- **Craniofacial:** bi-parietal breadth median 118 mm in *Homo*, 99 mm in *Australopithecus*,
-  96 mm in *Paranthropus* (ε² = 0.70). Post-orbital constriction index 79 in *Homo* vs 62
-  in *Paranthropus*; palate breadth 40, 30 and 35 mm respectively.
-- **Mandible:** corpus thickness at M1 has medians 26.0 mm (*Paranthropus*), 20.0 mm
-  (*Australopithecus*) and 16.6 mm (*Homo*); ε² = 0.50, P = 0.005. Corpus area, symphysis
-  area, symphysis width and the mental foramen height index show parallel patterns.
-- **Dentition:** mandibular M1 mesiodistal length is similar in the 10 species with values
-  (*Homo* median 12.45 mm vs *Australopithecus* 13.10 mm; ε² = 0.05, P = 0.277).
-  Twenty postcanine MD/BL traits and 12 anterior tooth traits are in the scan; enamel traits
-  have at most six species each and are reported descriptively.
-- **Pelvis:** the ASIS–AIIS angle is 21.4° in *Homo* and 33.5° in *Australopithecus*
-  (ε² = 0.70, P = 0.058). Seven other pelvic traits are tabulated.
-- **Basicranium, ear and postcranium:** labyrinthine canal radii cover 6 species, cochlear
-  traits 2 species, foramen-magnum traits 2–3 and postcranial cross-sections 2–3; these
-  support descriptive values only.
+**Cranial capacity:** median species ECV 341 cc (Early hominins), 420 cc (*Australopithecus*),
+485 cc (*Paranthropus*), 826 cc (*Homo*); ε² = 0.69, P = 0.0002.
+**Craniofacial:** bi-parietal breadth median 118 mm in *Homo*, 99 mm in *Australopithecus*,
+96 mm in *Paranthropus* (ε² = 0.70). Post-orbital constriction index 79 in *Homo* vs 62
+in *Paranthropus*; palate breadth 40, 30 and 35 mm respectively.
+**Mandible:** corpus thickness at M1 has medians 26.0 mm (*Paranthropus*), 20.0 mm
+(*Australopithecus*) and 16.6 mm (*Homo*); ε² = 0.50, P = 0.005. Corpus area, symphysis
+area, symphysis width and the mental foramen height index show parallel patterns.
+**Dentition:** mandibular M1 mesiodistal length is similar in the 10 species with values
+(*Homo* median 12.45 mm vs *Australopithecus* 13.10 mm; ε² = 0.05, P = 0.277).
+Twenty postcanine MD/BL traits and 12 anterior tooth traits are in the scan; enamel traits
+have at most six species each and are reported descriptively.
+**Pelvis:** the ASIS–AIIS angle is 21.4° in *Homo* and 33.5° in *Australopithecus*
+(ε² = 0.70, P = 0.058). Seven other pelvic traits are tabulated.
+**Basicranium, ear and postcranium:** labyrinthine canal radii cover 6 species, cochlear
+traits 2 species, foramen-magnum traits 2–3 and postcranial cross-sections 2–3; these
+support descriptive values only.
 
 <p align="center">
   <img src="images/fig-morphology-clade-profiles.png" alt="Morphology clade profiles across anatomical domains" width="860"/>
@@ -276,24 +262,24 @@ The intervals and mixed-taxon records are shown explicitly.
   <img src="images/fig-levant-intervals.png" alt="Levantine Homo age intervals" width="800"/>
 </p>
 
-## 💬 Discussion
+## Discussion
 
-- **Sampling is not demography.** Young localities dominate the compiled record, age
-  intervals are wide, and the age distribution has a clear young-mode shape. The age-density
-  model describes these records; it does not estimate a taphonomic or population signal.
-- **Morphology coverage is structured, not random.** *Homo* and *Paranthropus robustus*
-  contribute many records, while several species and systems have one or zero numeric
-  values. Record counts must not be treated as independent specimens.
-- **Morphology is more than one number.** ECV has the best species coverage (21 species),
-  but craniofacial, mandibular, pelvic and dental traits also separate or fail to separate
-  clades in informative ways. Coverage limits what can be compared: 63 traits meet the
-  coverage rule and many others are retained only as descriptive values.
-- **Clade contrasts are descriptive.** They are unweighted species comparisons without a
-  phylogenetic or body-mass control and are not causal estimates.
-- **Levant intervals need independent population-level evidence.** Site intervals and taxon
-  labels alone cannot establish replacement timing, gene flow or niche partitioning.
+**Sampling is not demography.** Young localities dominate the compiled record, age
+intervals are wide, and the age distribution has a clear young-mode shape. The age-density
+model describes these records; it does not estimate a taphonomic or population signal.
+**Morphology coverage is structured, not random.** *Homo* and *Paranthropus robustus*
+contribute many records, while several species and systems have one or zero numeric
+values. Record counts must not be treated as independent specimens.
+**Morphology is more than one number.** ECV has the best species coverage (21 species),
+but craniofacial, mandibular, pelvic and dental traits also separate or fail to separate
+clades in informative ways. Coverage limits what can be compared: 63 traits meet the
+coverage rule and many others are retained only as descriptive values.
+**Clade contrasts are descriptive.** They are unweighted species comparisons without a
+phylogenetic or body-mass control and are not causal estimates.
+**Levant intervals need independent population-level evidence.** Site intervals and taxon
+labels alone cannot establish replacement timing, gene flow or niche partitioning.
 
-## 📚 Data sources & licenses
+## Data sources & licenses
 
 | Source | Records | License |
 |---|---:|---|
@@ -306,7 +292,7 @@ literature measurements; cite the source in each row of the
 [long table](morphology/hominin_morphology_en.csv) and read the
 [verification report](morphology/verification_report.md) before reuse.
 
-## 🔗 References
+## References
 
 1. Uhen MD, et al. Paleobiology Database User Guide Version 1.0. *PaleoBios*. 2023;40(11).
 2. Uhen MD, et al. Paleobiology Database User Guide Version 2.0. *PaleoBios*. 2026;43(1).
