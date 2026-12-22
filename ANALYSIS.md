@@ -1,19 +1,20 @@
-<!-- Generated from reproduction_package/results/descriptive_report.md by `python code/analyze.py --sync-github`; do not edit this mirror by hand. -->
-
 # HomoSite: descriptive analysis of the site and species-morphology compilation
-
-**Analysis date:** 2026-12-22 · **script:** `reproduction_package/code/analyze.py` · **seed:** `20261222` · **permutations:** 20000 · **bootstrap:** 5000
 
 This report describes the current HomoSite tables: the locality compilation and the companion species-morphology long table. Every number below is computed from these two inputs at the hashes listed in §11. The report is descriptive: it summarises coverage, distributions, intervals and species-level contrasts in the assembled data.
 
 ## 1. Scope and analysis units
 
-- **Site table:** 1,744 locality records; **448** have a taxon string containing *Homo*. Types: 503 fossil and 1,241 lithic records. Sources: 1,418 F. Clark Howell Human Origins Locality Data Collective, 157 Paleobiology Database and 169 curated literature records.
-- **Morphology table:** 1,008 records for 28 species in 15 feature systems: 840 `reported` and 168 `no_data`. 367 records (36.4%) are explicitly labelled species means.
-- **Site ages are intervals.** The primary descriptive age is the arithmetic midpoint `(age_min + age_max) / 2`; the reported youngest and oldest endpoints are alternative summaries. A point age has zero-width interval.
-- **Morphology records are published statements, not independent specimens.** A record may be a single measurement, a range, a series or a species mean. For trait summaries a species value is the median of its numeric trait records and species are the comparison unit.
-- **Trait extraction is conservative.** 1,032 numeric values are parsed from 793 records into 119 named traits. Composite statements are split only where the value labels the component (MD/BL, MD/LL, AET/RET). Ranges use their midpoint and ± values their centre; one ECV lower-bound record is excluded from trait values. A trait enters the descriptive clade contrast when at least six species have a value and at least two clades contribute at least two species.
-- **Free-text fields.** `geology` and `fossils` are open text and are not converted into quantitative variables here. Taxon counts use the `taxon` field only. Site coverage and provenance fields (`refs`, `url`, `age_note`, `molecular`) are summarised as recorded.
+**Site table:** 1,744 locality records; **448** have a taxon string containing *Homo*. Types: 503 fossil and 1,241 lithic records. Sources: 1,418 F. Clark Howell Human Origins Locality Data Collective, 157 Paleobiology Database and 169 curated literature records.
+
+**Morphology table:** 1,008 records for 28 species in 15 feature systems: 840 `reported` and 168 `no_data`. 367 records (36.4%) are explicitly labelled species means.
+
+**Site ages are intervals.** The primary descriptive age is the arithmetic midpoint `(age_min + age_max) / 2`; the reported youngest and oldest endpoints are alternative summaries. A point age has zero-width interval.
+
+**Morphology records are published statements, not independent specimens.** A record may be a single measurement, a range, a series or a species mean. For trait summaries a species value is the median of its numeric trait records and species are the comparison unit.
+
+**Trait extraction is conservative.** 1,032 numeric values are parsed from 793 records into 119 named traits. Composite statements are split only where the value labels the component (MD/BL, MD/LL, AET/RET). Ranges use their midpoint and ± values their centre; one ECV lower-bound record is excluded from trait values. A trait enters the descriptive clade contrast when at least six species have a value and at least two clades contribute at least two species.
+
+**Free-text fields.** `geology` and `fossils` are open text and are not converted into quantitative variables here. Taxon counts use the `taxon` field only. Site coverage and provenance fields (`refs`, `url`, `age_note`, `molecular`) are summarised as recorded.
 
 ## 2. Site inventory
 
@@ -175,12 +176,17 @@ The clade scan places **13 traits at ε² ≥ 0.50** and **1 trait at BH q < 0.0
 
 Examples by anatomical domain:
 
-- **Cranial capacity.** Species-level median ECV is 341 cc in Early hominins (n=2), 420 cc in Australopithecus (n=5), 485 cc in Paranthropus (n=3) and 826 cc in Homo (n=11); ε² = 0.69, permutation P = 0.0002, q = 0.01.
-- **Craniofacial form.** Bi-parietal breadth is wider in Homo (median 118 mm) than in Australopithecus (99 mm) and Paranthropus (96 mm); ε² = 0.70. The post-orbital constriction index is 79 in Homo vs 62 in Paranthropus; palate breadth is 40 mm in Homo, 30 mm in Australopithecus and 35 mm in Paranthropus.
-- **Dentition.** Mandibular M1 mesiodistal length is similar in the 10 species with values (Homo median 12.45 mm vs Australopithecus 13.10 mm; ε² = 0.05, P = 0.277). Twenty postcanine MD/BL traits, 12 anterior tooth traits and eight enamel traits are available in the trait table. The anterior tooth traits are included in the scan; enamel metrics have at most six species per trait and do not meet the contrast rule.
-- **Mandible.** Corpus thickness at M1 is largest in Paranthropus (median 26.0 mm), intermediate in Australopithecus (20.0 mm) and smallest in Homo (16.6 mm); ε² = 0.50, P = 0.005, q = 0.16. Corpus area, symphysis area, symphysis width and the mental foramen height index show parallel descriptive separation.
-- **Pelvis.** The ASIS–AIIS angle differs descriptively between Homo (median 21.4°) and Australopithecus (33.5°); ε² = 0.70, P = 0.058, q = 0.22. Seven other pelvic traits (ilium orientation, sciatic notch, ischium/lower ilium/acetabulum length, tuberoacetabular sulcus and iliac tubercle width) are tabulated; their species coverage is 6–10 and several include a singleton Paranthropus species.
-- **Basicranium, ear and postcranium.** Labyrinthine canal radii cover 6 species, cochlear traits 2 species, foramen-magnum traits 2–3 and postcranial cross-sections 2–3; these support descriptive values only and were not entered into clade contrasts. Their trait-level values are retained in the trait table.
+**Cranial capacity.** Species-level median ECV is 341 cc in Early hominins (n=2), 420 cc in Australopithecus (n=5), 485 cc in Paranthropus (n=3) and 826 cc in Homo (n=11); ε² = 0.69, permutation P = 0.0002, q = 0.01.
+
+**Craniofacial form.** Bi-parietal breadth is wider in Homo (median 118 mm) than in Australopithecus (99 mm) and Paranthropus (96 mm); ε² = 0.70. The post-orbital constriction index is 79 in Homo vs 62 in Paranthropus; palate breadth is 40 mm in Homo, 30 mm in Australopithecus and 35 mm in Paranthropus.
+
+**Dentition.** Mandibular M1 mesiodistal length is similar in the 10 species with values (Homo median 12.45 mm vs Australopithecus 13.10 mm; ε² = 0.05, P = 0.277). Twenty postcanine MD/BL traits, 12 anterior tooth traits and eight enamel traits are available in the trait table. The anterior tooth traits are included in the scan; enamel metrics have at most six species per trait and do not meet the contrast rule.
+
+**Mandible.** Corpus thickness at M1 is largest in Paranthropus (median 26.0 mm), intermediate in Australopithecus (20.0 mm) and smallest in Homo (16.6 mm); ε² = 0.50, P = 0.005, q = 0.16. Corpus area, symphysis area, symphysis width and the mental foramen height index show parallel descriptive separation.
+
+**Pelvis.** The ASIS–AIIS angle differs descriptively between Homo (median 21.4°) and Australopithecus (33.5°); ε² = 0.70, P = 0.058, q = 0.22. Seven other pelvic traits (ilium orientation, sciatic notch, ischium/lower ilium/acetabulum length, tuberoacetabular sulcus and iliac tubercle width) are tabulated; their species coverage is 6–10 and several include a singleton Paranthropus species.
+
+**Basicranium, ear and postcranium.** Labyrinthine canal radii cover 6 species, cochlear traits 2 species, foramen-magnum traits 2–3 and postcranial cross-sections 2–3; these support descriptive values only and were not entered into clade contrasts. Their trait-level values are retained in the trait table.
 
 ![Clade profiles](images/fig-morphology-clade-profiles.png)
 
@@ -202,42 +208,11 @@ Figure 9 shows the species-by-trait matrix for 12 broadly covered traits. Values
 4. Trait parsing is deliberately conservative. Compound dental statements that do not label a single component (for example a text string listing several teeth) remain at record level and do not enter trait-level summaries. Ranges are reduced to midpoints, ± values to their centre.
 5. The clade contrasts are descriptive, unweighted species comparisons without phylogenetic or body-size control. They do not estimate causal effects; BH q values account only for the number of traits examined, not for dependence among traits or species.
 
-## 11. Reproducibility and files
-
-```bash
-pip install -r requirements.txt
-cd reproduction_package
-python code/analyze.py
-python code/analyze.py --sync-github   # refresh README images and github_readme/ANALYSIS.md
-python code/test_analysis.py
-```
-
-Input SHA-256: sites `fb0ed6186773d4029c4421f10b21a2de5f18dc31e63e837da12f23c8a2c37bbe`; morphology `d26642759e0d4dac06bff135421675d5fb0fe87731c75496bbd6f44d9e11c0d8`. Tested with Python 3.12.4, NumPy 1.26.4, pandas 2.2.2, SciPy 1.13.1, Matplotlib 3.8.4.
-
-| Output | Contents |
-|---|---|
-| `results/descriptive_report.md` | this document |
-| `results/analysis_report.txt` | compact Chinese plain-text summary |
-| `results/descriptive_results.json` | machine-readable counts, tests, model fits and metadata |
-| `results/tables/morphology_coverage.csv` | reported/no-data records by species × feature system |
-| `results/tables/morphology_system_summary.csv` | one row per feature system |
-| `results/tables/morphology_trait_inventory.csv` | all 119 named traits, units and coverage |
-| `results/tables/morphology_trait_species.csv` | species-level trait medians |
-| `results/tables/morphology_trait_tests.csv` | the 63 clade contrasts with ε², permutation P and BH q |
-| `results/tables/site_age_summary.csv` | Homo age summaries for three age definitions |
-| `results/tables/site_age_subsets.csv` | midpoint age by record subset |
-| `results/tables/site_age_by_source.csv` | midpoint age by source |
-| `results/tables/site_latitude_bands.csv` | counts by 10° latitude band |
-| `results/tables/site_taxon_counts.csv` | non-exclusive named-taxon mention counts |
-| `results/tables/age_density_models.csv` | truncated power-law, log-normal and log-logistic fits |
-| `results/tables/levant_sites.csv` | the 17 Levant records with group labels and intervals |
-
-Figures are in `results/figures/` (files numbered in the order shown above).
-
 ## 12. Sources behind the data and models
 
-- Measurement sources are cited row-by-row in `morphology/hominin_morphology_en.csv`; provenance and verification notes are in `morphology/verification_report.md`. Key morphology sources include Berger et al. 2015 (*eLife* 4:e09560), Olejniczak et al. 2008 (*Biol. Lett.* 4:406–410) and the sources in `morphology/expansion_2026_sources.md`.
-- Site provenance and quality-control records are in `site_audit/site_audit_report_after_fix.md` and `site_audit/revision_log.md`.
-- Age-density context: Surovell et al. 2009, *J. Archaeol. Sci.* 36:1715–1724; Surovell & Brantingham 2007, *J. Archaeol. Sci.* 34:1868–1877.
-- Site data: F. Clark Howell Human Origins Locality Data Collective; Paleobiology Database (Uhen MD, et al. Paleobiology Database User Guide, *PaleoBios* 2023;40(11); 2026;43(1)).
+Key morphology sources include Berger et al. 2015 (*eLife* 4:e09560), Olejniczak et al. 2008 (*Biol. Lett.* 4:406–410).
+
+Age-density context: Surovell et al. 2009, *J. Archaeol. Sci.* 36:1715–1724; Surovell & Brantingham 2007, *J. Archaeol. Sci.* 34:1868–1877.
+
+Site data: F. Clark Howell Human Origins Locality Data Collective; Paleobiology Database (Uhen MD, et al. Paleobiology Database User Guide, *PaleoBios* 2023;40(11); 2026;43(1)).
 
