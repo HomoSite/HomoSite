@@ -97,8 +97,7 @@ The 449 named mentions are non-exclusive: 193 *H. sapiens*, 114 *H. neanderthale
 56 *H. erectus* s.l. and 37 *H. heidelbergensis*.
 
 The [full report](ANALYSIS.md) gives the methods, coverage tables, all trait
-contrasts, limitations and file links. Machine-readable results are in
-[`reproduction_package/results/descriptive_results.json`](reproduction_package/results/descriptive_results.json).
+contrasts, limitations and file links. 
 
 ## Data & methods
 
